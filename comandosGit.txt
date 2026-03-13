@@ -1,0 +1,5 @@
+Ver commit con detalle
+
+git log --graph --pretty=format:'%C(yellow)%h%Creset -%C(auto)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset'
+
+
